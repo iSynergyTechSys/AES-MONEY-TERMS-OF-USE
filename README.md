@@ -13,7 +13,7 @@ AES is organized around three pillars:
 - **Earn** money: find paid engagement opportunities and job listings offered by third parties.
 - **Save** money: find discounts on everyday and healthcare products and services, including virtual care, offered by third parties.
 
-By creating an account, clicking "I Agree" (or a similar button), or otherwise using the Services, you confirm that you have read, understood, and agree to these Terms and to our [Privacy Policy](https://marketplace.aesmoney.com/privacy), which is incorporated by reference, together with our GLBA Privacy Notice (<https://marketplace.aesmoney.com/glba-notice>) and our Consumer Health Data Privacy Notice (<https://marketplace.aesmoney.com/consumer-health-data>). If you do not agree, do not use the Services.
+By creating an account, clicking "I Agree" (or a similar button), or otherwise using the Services, you confirm that you have read, understood, and agree to these Terms and to our [Privacy Policy](https://marketplace.aesmoney.com/privacy), which is incorporated by reference, together with our [GLBA Privacy Notice](https://marketplace.aesmoney.com/glba-notice) and our [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data). If you do not agree, do not use the Services.
 
 **IMPORTANT ARBITRATION NOTICE: SECTION 17 CONTAINS A BINDING ARBITRATION AGREEMENT AND A CLASS ACTION WAIVER. UNLESS YOU OPT OUT WITHIN 30 DAYS AS DESCRIBED IN SECTION 17.8, YOU AND AES AGREE TO RESOLVE MOST DISPUTES IN INDIVIDUAL ARBITRATION INSTEAD OF IN COURT. THIS MEANS YOU ARE GIVING UP YOUR RIGHT TO SUE AES IN A COURT OF LAW, YOUR RIGHT TO HAVE A JUDGE OR JURY DECIDE YOUR CLAIMS, AND YOUR RIGHT TO PARTICIPATE IN A CLASS ACTION.**
 
