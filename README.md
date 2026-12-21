@@ -242,4 +242,4 @@ AES provides customer support by email and through the Services. AES does not of
 
 **Complaints.** If you have a complaint, please contact us first so we can try to resolve it. You may also contact the Consumer Financial Protection Bureau (consumerfinance.gov), the Federal Trade Commission (reportfraud.ftc.gov), or the New Jersey Division of Consumer Affairs.
 
-**Related notices:** [GLBA Privacy Notice](https://marketplace.aesmoney.com/glba-notice) · [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data) · [Terms of Use](https://marketplace.aesmoney.com/terms)
+**Related notices:** [Privacy Policy](https://marketplace.aesmoney.com/privacy) · [GLBA Privacy Notice](https://marketplace.aesmoney.com/glba-notice) · [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data)
