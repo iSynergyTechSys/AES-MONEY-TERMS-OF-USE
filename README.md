@@ -1,6 +1,6 @@
 # AES Money LLC — Terms of Use
 
-**Effective Date:** December 25, 2026 **|**  **Version:** v1.0
+**Effective Date:** December 25, 2026   **Version:** v1.0
 
 ## 1. Welcome and Acceptance of These Terms
 
